@@ -18,13 +18,13 @@
     "better-sqlite3": "^11.5.0",
     "dotenv": "^17.4.2",
     "geoip-lite": "^2.0.3",
-    "ioredis": "^6.0.0",
+    "ioredis": "^6.1.0",
     "node-fetch": "^2.7.0"
   },
   "devDependencies": {
     "@types/better-sqlite3": "^7.6.13",
     "@types/geoip-lite": "^1.4.4",
-    "@types/node": "^26.6.1",
+    "@types/node": "^26.6.11",
     "tsup": "^8.3.5",
     "typescript": "^7.0.2"
   }
